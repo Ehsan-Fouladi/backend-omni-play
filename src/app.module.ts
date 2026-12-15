@@ -10,6 +10,7 @@ import { MailerConfigService } from './core/config/mailer.config';
 import { RedisModule } from './common/redis/redis.module';
 import { ProfilesModule } from './modules/profiles/profiles.module';
 import { SeedServiceModule } from './modules/seed-service/seed-service.module';
+import { MatchHistoryModule } from './modules/match-history/match-history.module';
 
 @Module({
   imports: [
@@ -25,6 +26,7 @@ import { SeedServiceModule } from './modules/seed-service/seed-service.module';
     AuthModule,
     ProfilesModule,
     SeedServiceModule,
+    MatchHistoryModule,
   ],
 })
 export class AppModule {}
